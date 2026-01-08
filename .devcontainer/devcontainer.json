@@ -1,0 +1,13 @@
+{
+    "name": "Kali-Linux-Cloud",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+    },
+    "remoteUser": "kali",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {}
+    }
+}
